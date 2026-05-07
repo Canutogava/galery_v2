@@ -1,0 +1,211 @@
+{
+  "static": [
+    {
+      "src": "foto/static/photo_2026-05-06_22-20-05.jpg",
+      "caption": "Теща приказала сфоткаться, пришлось подчиниться 😅",
+      "date": "2026-04-03",
+      "badge": "",
+      "filename": "photo_2026-05-06_22-20-05.jpg"
+    },
+    {
+      "src": "foto/static/photo_2026-05-06_22-22-34.jpg",
+      "caption": "Бухлооо бллл",
+      "date": "2026-04-26",
+      "badge": "🍻",
+      "filename": "photo_2026-05-06_22-22-34.jpg"
+    },
+    {
+      "src": "foto/static/photo_2026-05-06_22-25-19.jpg",
+      "caption": "Рататуй блл",
+      "date": "2025-12-30",
+      "badge": "🐭",
+      "filename": "photo_2026-05-06_22-25-19.jpg"
+    },
+    {
+      "src": "foto/static/photo_2026-05-06_22-31-02.jpg",
+      "caption": "Лысик",
+      "date": "2026-04-01",
+      "badge": "🐱",
+      "filename": "photo_2026-05-06_22-31-02.jpg"
+    }
+  ],
+  "user": [
+    {
+      "src": "foto/user_photos/photo_2026-05-07_22-24-03.jpg",
+      "caption": "Бомба",
+      "date": "2025-02-15",
+      "badge": "🌸",
+      "filename": "photo_2026-05-07_22-24-03.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_22-24-03.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-07-57.jpg",
+      "caption": "спиздить или не спиздить соню хмм",
+      "date": "2026-04-18",
+      "badge": "🐱",
+      "filename": "photo_2026-05-07_23-07-57.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-07-57.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-16-28.jpg",
+      "caption": "суки рабуділі єєє",
+      "date": "2026-04-03",
+      "badge": "🌟",
+      "filename": "photo_2026-05-07_23-16-28.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-16-28.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-18-12.jpg",
+      "caption": "днюшка удалась))))",
+      "date": "2026-04-03",
+      "badge": "💕",
+      "filename": "photo_2026-05-07_23-18-12.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-18-12.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-18-59.jpg",
+      "caption": "запістваємся не пажалєєтє",
+      "date": "2026-02-03",
+      "badge": "🎀",
+      "filename": "photo_2026-05-07_23-18-59.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-18-59.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-19-56.jpg",
+      "caption": "ну красавчик))",
+      "date": "2026-01-31",
+      "badge": "☁️",
+      "filename": "photo_2026-05-07_23-19-56.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-19-56.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-20-46.jpg",
+      "caption": "акрабаты епта",
+      "date": "2025-12-20",
+      "badge": "🦋",
+      "filename": "photo_2026-05-07_23-20-46.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-20-46.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-21-42.jpg",
+      "caption": "помнишь как холодно былоо",
+      "date": "2025-12-06",
+      "badge": "💗",
+      "filename": "photo_2026-05-07_23-21-42.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-21-42.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-22-49.jpg",
+      "caption": "праститутачка мая)😍",
+      "date": "2025-10-19",
+      "badge": "🍑",
+      "filename": "photo_2026-05-07_23-22-49.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-22-49.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-23-43.jpg",
+      "caption": "во как умею))",
+      "date": "2025-09-07",
+      "badge": "💫",
+      "filename": "photo_2026-05-07_23-23-43.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-23-43.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-24-27.jpg",
+      "caption": "ти не ти коли голодний",
+      "date": "2026-05-04",
+      "badge": "🌷",
+      "filename": "photo_2026-05-07_23-24-27.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-24-27.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-25-14.jpg",
+      "caption": "пока саша не відєт))",
+      "date": "2026-04-21",
+      "badge": "💕",
+      "filename": "photo_2026-05-07_23-25-14.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-25-14.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-26-10.jpg",
+      "caption": "покорила горуу)))",
+      "date": "2025-02-16",
+      "badge": "🌟",
+      "filename": "photo_2026-05-07_23-26-10.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-26-10.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-26-48.jpg",
+      "caption": "+жижа + вайб",
+      "date": "2026-03-01",
+      "badge": "💗",
+      "filename": "photo_2026-05-07_23-26-48.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-26-48.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-30-01.jpg",
+      "caption": "за киндер отдался)))",
+      "date": "2025-05-04",
+      "badge": "🌷",
+      "filename": "photo_2026-05-07_23-30-01.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-30-01.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-32-04.jpg",
+      "caption": "цьомики",
+      "date": "2025-07-02",
+      "badge": "✨",
+      "filename": "photo_2026-05-07_23-32-04.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-32-04.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-33-09.jpg",
+      "caption": "а вот нехуй шпать на аботе🥰",
+      "date": "2025-08-03",
+      "badge": "🍑",
+      "filename": "photo_2026-05-07_23-33-09.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-33-09.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-34-19.jpg",
+      "caption": "ваа миленькие",
+      "date": "2026-04-25",
+      "badge": "✨",
+      "filename": "photo_2026-05-07_23-34-19.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-34-19.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-36-09.jpg",
+      "caption": "сломала игру #читер228",
+      "date": "2026-03-01",
+      "badge": "🎀",
+      "filename": "photo_2026-05-07_23-36-09.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-36-09.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-36-51.jpg",
+      "caption": "мы не курим🤙🏻",
+      "date": "2026-01-20",
+      "badge": "🐰",
+      "filename": "photo_2026-05-07_23-36-51.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-36-51.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-38-21.jpg",
+      "caption": "барашка дамой зашла😝",
+      "date": "2026-02-14",
+      "badge": "🍓",
+      "filename": "photo_2026-05-07_23-38-21.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-38-21.jpg"
+    },
+    {
+      "src": "foto/user_photos/photo_2026-05-07_23-39-52.jpg",
+      "caption": "он явно чота задумал",
+      "date": "2025-02-16",
+      "badge": "🍑",
+      "filename": "photo_2026-05-07_23-39-52.jpg",
+      "thumb": "foto/thumbs/thumb_photo_2026-05-07_23-39-52.jpg"
+    }
+  ],
+  "updated_at": "2026-05-07 23:40:42"
+}
